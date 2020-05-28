@@ -1,3 +1,11 @@
+### [决战分片之颠 ？全面对比波卡和以太坊2.0的设计](https://www.8btc.com/article/601633)
+
+### [密码学原语如何应用？解析密文同态性的妙用](https://mp.weixin.qq.com/s/DPyMPksg8kVu7hTSCkRdxw)
+典型的多密钥同态加密算法可以参考Clear and McGoldrick (CRYPTO 2015)、Mukherjee and Wichs (EUROCRYPT 2016)相关的论文。
+![](https://mmbiz.qpic.cn/sz_mmbiz_png/VEicRVnDkYpRGF13clNs8Qp9zvRicicmQjiaaq930Ng7RVYngpRMtibfcPWW9WaQhrXGnW5259F1icoIibrbRCIKTiad2A/640?wx_fmt=png&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+
+目前多密钥同态加密方案，随着参与方个数的增加，系统性能会急剧降低。对于一些需求比较明确的多方协作场景，相较于多密钥同态加密方案，定制构造的安全多方计算协议或许更有效。
+
 ### [基于身份的密码学](https://blog.thalesesecurity.com/2019/09/26/identity-based-cryptography/)
 是IBC的综述，很全。谈到了对IBE/IBS的各种扩展：  
 - 基于身份的签密方案。  
