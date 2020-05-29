@@ -1,3 +1,21 @@
+### [又快又便宜的 BTC 转账方式——闪电网络](https://www.8btc.com/media/602729)
+2015 年 2 月的一篇论文《The Bitcoin Lightning Network: Scalable Off-Chain Instant Payments》提出了比特币闪电网络转账的概念。
+
+首先需要了解两个核心概念：
+
+RSMC （Recoverable Sequence Maturity Contract）
+HTLC （Hashed Timelock Contract）
+RSMC 就是类似准备金机制。先假定交易双方之间存在一个「微支付通道」（资金池）。
+双方都预存一部分资金到「微支付通道」里，之后每次交易，就对交易后的资金分配方案共同进行确认，同时签字作废旧的版本。
+
+只有在提现时候才需要通过区块链。任何一个版本的方案都需要经过双方的签名认证才合法。
+
+HTLC 其实就是限时转账。理解起来其实也很简单，通过智能合约，双方约定转账方先冻结一笔钱，并提供一个哈希值，如果在一定时间内有人能提出一个字符串，使得它哈希后的值跟已知值匹配（实际上意味着转账方授权了接收方来提现），则这笔钱转给接收方。
+
+HTLC 的另外一个作用是，保障任意两个人之间的转账都可以通过一条首尾相接的支付通道来完成。
+
+![](https://img.chainnews.com/material/images/940b5b323a16929abd5f5764ce4f2406.jpg-article)
+
 ### [密码学原语如何应用？解析密码学承诺的妙用](https://www.8btc.com/media/599164)
 哈希承诺
 
