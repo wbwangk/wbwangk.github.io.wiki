@@ -1,3 +1,9 @@
+### [阿里巴巴执行副总裁曾鸣：区块链创业是一场长跑](https://www.8btc.com/article/603114)
+
+Vitalik Buterin把去中心化分为三个层面来考虑：架构层面、决策层面和逻辑层面。他认为区块链在架构和决策层面是去中心化的，但在逻辑层面是中心化的。架构层面是去中心化的，或者更准确说是分布式的。而逻辑层面的中心化，指的是global ledger， 也就是统一数据库，统一记账。 
+
+Vitalik Buterin进一步分析了大家经常提到的支持去中心化的三个原因：fault tolerance，attack resistance，and collusion resistance。（容错、抗攻击、抗共谋）
+
 ### [四年等待，波卡主网终上线，一个时代的第一步！](https://www.8btc.com/media/603217)
 坊间流传，区块链行业的三大谜题是：中本聪是谁？FileCoin 什么时候启动？波卡 (Polkadot) 主网什么时候上线？
 对我而言，波卡 (Polkadot) 就像是这些历史性计算机之间的第一个互联网连接。 
