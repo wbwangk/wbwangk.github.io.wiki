@@ -1,3 +1,46 @@
+### [侧链实现的技术基础是双向锚定 其具体实现方式可以分为这几类](https://www.jinse.com/blockchain/189868.html)
+侧链实现的技术基础是双向锚定（Two-way Peg），通过双向锚定技术，可以实现暂时的将数字资产在主链中锁定，同时将等价的数字资产在侧链中释放，同样当等价的数字资产在侧链中被锁定的时候，主链的数字资产也可以被释放。
+
+SPV（Simplified Payment Verification）模式是最初的侧链白皮书《Enabling Blockchain Innovations with Pegged Sidechains》中的去中心化双向锚定技术最初设想。SPV是一种用于证明交易存在的方法，通过少量数据就可以验证某个特定区块中交易是否存在。
+
+在SPV模式中，用户在主链上将数字资产发送到主链的一个特殊的地址，这样做会锁定主链的数字资产，该输出仍然会被锁定在可能的竞争期间内，以确认相应的交易已经完成，随后会创建一个SPV证明并发送到侧链上。此刻，一个对应的带有SPV证明的交易会出现在侧链上，同时验证主链上的数字资产已经被锁住，然后就可以在侧链上打开具有相同价值的另一种数字资产。
+
+### [比特币新功能的扩展，侧链Liquid将涉及STO、零知识证明、Simplicity智能合约等](https://www.8btc.com/article/604213)
+注：以下内容摘译自新版《[Liquid白皮书](https://blockstream.com/assets/downloads/pdf/liquid-whitepaper.pdf)》
+
+
+**保密交易（CT）和防弹证明（Bulletproofs）**
+ 
+与比特币网络不同，Liquid交易的任何输入或输出通常没有明确的金额，相反，这些金额被Pedersen commitments所取代，这种密码学承诺具有同态的特殊性质，这意味着它们可以被加在一起产生新的 commitment。
+
+这意味着，虽然验证者没有显示有关潜在金额的信息，但是验证者可以将输入承诺和输出承诺相加，并检查结果是否相等，从而确保没有发生通货膨胀。同时，由于没有可见的数据量，用户的隐私性大大提高，其隐藏了每笔交易的总传输量，使得找零输出与普通输出不可区分，从而极大地增强了CoinJoin的隐私保证。
+
+这个功能，便被称为保密交易（CT），它是由Gregory Maxwell为Liquid 开发的一种技术，此后保密交易（CT）被很多其他区块链方案所采用（例如门罗币和MimbleWimble）。
+
+为了允许用户提供其币属性的密码学证明，Blockstream还帮助开发了[Bulletproofs](https://www.8btc.com/tag/bulletproofs)（防弹证明），这是一种通用的零知识证明系统，其针对Pedersen commitments进行了优化。
+
+这使得这些属性能够被证明，同时保留基础金额的完美私密性。
+
+
+### [stegos中文白皮书](https://github.com/stegos/stegos/wiki/Whitepaper-CN)
+Stegos隐私平台（Stegos）创建独特的设计，其结合了区块链和代币，实现了第一个安全，高效且环保的完全隐私的加密货币。Stegos完全可扩展(scalable)和可剪枝(prunable)，确保区块链保持小而不会影响信任。 
+
+Stegos是一种快速且高度可扩展的，此外，还有一个独特属性，Stegos是一种小区块链。使用安全加密剪枝技术（pruning）从区块链中安全删除用过的数据。
+
+MimbleWimble是一种区块链格式和协议，它依靠强大的加密原语提供高级可扩展性，隐私性和可替代性。
+
+### [区块链的 Pruning(修剪) 机制 ](https://www.sohu.com/a/322603768_641281)
+
+ 这两天狗狗币的 1.14.x 的 Release Notes 里提到了“Pruning(修剪)机制”，这个机制可以让节点存储本地的区块数据小很多：
+
+https://github.com/dogecoin/dogecoin/blob/master/doc/release-notes.md
+
+这个 Pruning 机制，之前我在门罗币的一个 Release Note 也看到了：
+
+https://web.getmonero.org/zh-cn/2019/02/01/pruning.html
+
+门罗币是 0.14.x 版本开始引入的这种机制，当配置了这个机制后，节点的区块数据可以被“修剪”掉 2/3。
+
 ### [阿里巴巴执行副总裁曾鸣：区块链创业是一场长跑](https://www.8btc.com/article/603114)
 
 Vitalik Buterin把去中心化分为三个层面来考虑：架构层面、决策层面和逻辑层面。他认为区块链在架构和决策层面是去中心化的，但在逻辑层面是中心化的。架构层面是去中心化的，或者更准确说是分布式的。而逻辑层面的中心化，指的是global ledger， 也就是统一数据库，统一记账。 
