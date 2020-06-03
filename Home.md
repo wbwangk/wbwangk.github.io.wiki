@@ -1,3 +1,15 @@
+### [密码学承诺之Pedersen commitment原理及应用(佩德森承诺)](https://zhuanlan.zhihu.com/p/108659500)
+
+离散对数承诺，基于椭圆曲线的Pedersen承诺。
+
+Pedersen承诺的同态性是指，如果comm1，comm2分别是使用盲因子r1，r2的对v1，v2的承诺，则comm(v3,r3)==comm(v1,r1)*comm(v2,r2)
+
+基于EC的Pedersen承诺具有加法同态性：
+
+Comm(k1,r1) + Comm(k2,r2) = k1*G+r1*H + k2*G+r2*H = (k1+k2)G+(r1+r2)H = Comm(k1+k2,r1+r2)
+
+虽然Pederson承诺证明了数字之间的关系，但是并没有限制任何数字的取值区间，因此还需要对隐藏的数值进行范围证明！
+
 ### [侧链实现的技术基础是双向锚定 其具体实现方式可以分为这几类](https://www.jinse.com/blockchain/189868.html)
 侧链实现的技术基础是双向锚定（Two-way Peg），通过双向锚定技术，可以实现暂时的将数字资产在主链中锁定，同时将等价的数字资产在侧链中释放，同样当等价的数字资产在侧链中被锁定的时候，主链的数字资产也可以被释放。
 
