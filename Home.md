@@ -1,4 +1,4 @@
-
+### [从 Tether 到 Libra：稳定币、数字货币和货币的未来](https://www.8btc.com/media/605932)
 ### [隐私计算与区块链或成为海南数字经济新的基础设施](https://www.8btc.com/media/605616)
 
 ### [对标 Facebook Libra 的开源支付网络 Celo 分析报告](https://www.8btc.com/article/605874)
