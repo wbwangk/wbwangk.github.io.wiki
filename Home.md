@@ -1,4 +1,5 @@
 ### [孟岩：对 COMP 通证经济模型的一般性评价](https://www.8btc.com/article/613421)
+当铺
 
 ### [一文读懂区块链中的“链上”和“链下”](https://www.8btc.com/media/612243)
 ![](https://appserversrc.8btc.com/post/d43a271110780c4dfe69584881b83662.jpeg)
