@@ -1,3 +1,14 @@
+### [埃森哲：区块链商业价值全扫描（附下载）](https://www.accenture.cn/_acnmedia/PDF-122/Accenture-Zhanwang-Blockchain-Value.pdf#zoom=50)
+
+### [零知识证明介绍](https://mp.weixin.qq.com/s/3SMJ5VJcUR0zESTLxNX7tQ)
+交互式零知识证明---色盲游戏  
+非交互零知识证明---数独游戏  
+零知识证明应用场景：隐私、扩容（链下扩容、链上压缩）、递归零知识证明  
+零知识证明协议  
+零知识证明开发工具  
+
+### [全球最大公募基金Vanguard在区块链上ABS测试项目的启示](https://www.8btc.com/article/615587)
+
 ### [矿机、交易所、预言机，在区块链行业"卖水"比"淘金"更赚钱？](https://www.8btc.com/media/614592)
 
 1. 卖矿机  
