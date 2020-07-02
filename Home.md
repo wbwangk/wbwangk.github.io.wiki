@@ -1,3 +1,6 @@
+### [给加密数据绑“后门”？美国《合法获取加密数据法》引关注](https://www.8btc.com/media/616356)
+据美国参议院司法委员会称，在《合法访问加密数据法》下，一旦执法机构获得执行令，设备制造商和服务提供商就必须要协助执法部门访问加密数据，这种协助将会有助于执法。
+
 ### [埃森哲：区块链商业价值全扫描（附下载）](https://www.accenture.cn/_acnmedia/PDF-122/Accenture-Zhanwang-Blockchain-Value.pdf#zoom=50)
 
 ### [零知识证明介绍](https://mp.weixin.qq.com/s/3SMJ5VJcUR0zESTLxNX7tQ)
