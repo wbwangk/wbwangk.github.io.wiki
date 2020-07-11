@@ -1,3 +1,5 @@
+### [中移动区块链+边缘计算技术白皮书](https://res-www.zte.com.cn/mediares/zte/Files/PDF/white_book/202006161718.pdf?la=zh-CN)
+
 ### [2020年上半年区块链专利新增3391件，前百企业拥有超过50%的专利](https://www.odaily.com/post/5152914)
 其中山东爱城市网信息技术有限公司以240件登顶
 ### [科普 | 用密钥分割改进ETH 2.0的验证者体验](https://www.8btc.com/article/616933)
