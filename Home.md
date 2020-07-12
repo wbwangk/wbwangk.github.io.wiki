@@ -1,3 +1,4 @@
+### [QID或将成为工业互联网时代的奇点事件](https://office.inspur.com/eportal/ui?pageId=2026745&articleKey=4108592&columnId=2026746)
 ### [济南市工信局考察浪潮QID应用场景](https://office.inspur.com/eportal/ui?pageId=2026729&articleKey=4108978&columnId=2028363)
 
 ### [中移动区块链+边缘计算技术白皮书](https://res-www.zte.com.cn/mediares/zte/Files/PDF/white_book/202006161718.pdf?la=zh-CN)
