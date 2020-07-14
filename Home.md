@@ -1,3 +1,15 @@
+###【译】SNARKs讲解（翻译的质量高）
+[【译】SNARKs讲解「第一部分」：同态隐藏](https://blog.csdn.net/u010088996/article/details/96499169)  
+[【译】SNARKs讲解「第二部分」：多项式的盲求值](https://blog.csdn.net/u010088996/article/details/96541720)  
+[【译】SNARKs讲解「第三部分」：关于系数知识的测试和假设](https://blog.csdn.net/u010088996/article/details/96633958)  
+[【译】SNARKs讲解「第四部分」：如何让多项式盲求值可验证](https://blog.csdn.net/u010088996/article/details/96652343)  
+[【译】SNARKs讲解「第五部分」：从计算到多项式](https://blog.csdn.net/u010088996/article/details/96652627)  
+[【译】SNARKs讲解「第六部分」：皮诺曹协议](https://blog.csdn.net/u010088996/article/details/96652715)   
+[【译】SNARKs讲解「第七部分」：椭圆曲线的配对](https://blog.csdn.net/u010088996/article/details/96652825)  
+
+### [点融的安全多方计算](https://v.qq.com/x/page/c0971ch2x7w.html)
+实际上是同态加密后写链，用于个人授权多个数据提供方提供加密后的数据进行累加后个人解密。
+
 ### [QID或将成为工业互联网时代的奇点事件](https://office.inspur.com/eportal/ui?pageId=2026745&articleKey=4108592&columnId=2026746)
 ### [济南市工信局考察浪潮QID应用场景](https://office.inspur.com/eportal/ui?pageId=2026729&articleKey=4108978&columnId=2028363)
 
