@@ -1,3 +1,12 @@
+### [区块链相关职业信息正式发布意味着什么？](https://www.8btc.com/article/621766)
+2-02-10-15区块链工程技术人员  
+4-04-05-06区块链应用操作员  
+
+### [2020年的预言机，很像2017年的公链](https://www.8btc.com/media/622811)
+
+### [SoK：安全多方计算通用框架](https://zhuanlan.zhihu.com/p/72119587?from_voters_page=true)
+![](https://pic2.zhimg.com/80/v2-a5629a998aaebea762af26c216a94b89_720w.jpg)
+
 ###【译】SNARKs讲解（翻译的质量高）
 [【译】SNARKs讲解「第一部分」：同态隐藏](https://blog.csdn.net/u010088996/article/details/96499169)  
 [【译】SNARKs讲解「第二部分」：多项式的盲求值](https://blog.csdn.net/u010088996/article/details/96541720)  
