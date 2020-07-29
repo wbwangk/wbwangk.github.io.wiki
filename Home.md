@@ -1,3 +1,16 @@
+### [物联网设备身份认证--阿里云](https://iot.aliyun.com/products/ID2?spm=5176.10695662.1368381.2.4f105d21My1daW&source=neibu_aliyunguanwang)  [物联网设备身份认证--腾讯云](https://cloud.tencent.com/document/product/1086)
+
+### [一文读懂比特币Schnorr签名](https://www.8btc.com/media/390831)
+ECDH是一种方法称为椭圆曲线Diffie-Hellmam交换（Elliptic Curve Diffie-Hellmam exchange）。
+
+Schnorr签名被当作是随机预言模型中最简单的安全数字签名方案，它很有效并且生成短签名，获得美国专利4995082，该专利于2008年2月到期[7]。
+
+
+### [2020上半年全球企业区块链发明专利排行榜（TOP100）](https://mp.weixin.qq.com/s/WIS41kSKpkzfsT2arVvIbQ)
+
+### [ 区块链的基石--椭圆曲线密码学](https://segmentfault.com/a/1190000017060251)
+讲解Schnorr签名到位，有例子
+
 ### [40 个大项目、数百家企业竞标：百家中标](https://mp.weixin.qq.com/s/z5mPnItXO2II0vt2bp-ibg)
 2020年4月22日，工信部对2020年工业互联网创新发展工程40个项目进行公开招标。包括基于工业互联网网络体系综合公共服务平台、工业互联网标识解析二级节点项目、面向“5G+工业互联网”的网络设备及系统测试平台项目等多个项目，主要围绕平台、网络、安全、标识解析、5G+等内容的具体项目进行公开招标。
 
