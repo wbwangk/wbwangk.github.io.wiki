@@ -1,3 +1,32 @@
+### [共识算法-PBFT](https://blog.csdn.net/wuzhengfei1112/article/details/105890053)
+客户端（c）：向primary发起请求的客户端节点；会触发view change。
+
+主节点（primary）：在收到请求后请求分配序号，排好序后广播。
+
+备份节点（replica，也称副本节点）：接收广播消息，验证请求合法性，投票，触发view change协议来推举新的主节点。
+
+视图（view）：一个view中存在一个主节点和多个副本节点，它描述了一个多副本系统的当前状态。另外，节点是在同一个view上对数据达成共识，不能跨域view。
+![](https://img-blog.csdnimg.cn/20200502141924967.png)
+[MIT的PBFT论文](http://pmg.csail.mit.edu/papers/osdi99.pdf)
+
+### [Origo：区块链真正的黑科技 隐私智能合约](http://www.cctv-cmpany.com/shangye/38089.html)
+门罗，达世，ZCash这类匿名币虽然解决了区块链上交易环节的隐私，但是它们都没有能够为智能合约提供隐私。
+
+公链项目Origo.Network，就是在解决智能合约隐私的为数不多的明星项目之一。libsnark核心开发者Howard Wu亲自顾问站台。
+
+Origo.Network以零知识证明技术作为切入点，结合新创造的加密编译器，并配合相应的支持隐私的底层扩容技术，使得智能合约上的数据都可以随意做到隐私/公开的切换
+
+“Origo=以太坊+ZCash。同时解决V神口中的区块链两大问题——隐私和扩容，让隐私和智能合约可以兼得。”
+
+### [零知识证明+智能合约，Origo认为隐私是区块链商用的关键之一 ](https://www.sohu.com/a/274777290_100184917)
+Origo 的方案包括 Layer 1（链上）和 Layer 2（链下）。Layer 1 负责存证和验证执行，Layer 2 负责执行计算。
+据创始团队成员张逸嘉介绍，合同（KYC 量表）双方需要把智能合约涉及到的信息的哈希值放到链上（保证合同对应参数不可篡改）；输入数据的哈希值存到链上后，根据场景主链或双方会将加密数据发给链下执行者（Executor）；执行者完成计算后将结果和在链下生成的零知识证明（ZKP，Zero—Knowledge Proof），提交给链上验证，以证明自身正确执行了运算以及得到结果。其中哈希上链主要是为了后续常出现合同纠纷，防止数据输入方篡改数据。
+
+Origo 采取的策略是先输出解决方案（Origo inside计划），帮助企业用户将联盟链和公链打通，企业用户在公链上存证数据哈希，而数据源可以来自联盟链，企业在链下执行运算。即数据提供者和执行者合一。
+
+本质上，这种方案主要起到“电子证据”的作用，要实现绝对隐私，张逸嘉表示，有三种方式可考虑：同态加密、安全多方计算（sMPC，Secure Multi-party Computation）和未被破解的 SGX （Intel 的可信硬件产品）。
+
+
 ### [Fabric国密改造开放治理项目 wiki](https://github.com/Hyperledger-TWGC/fabric-gm-wiki/wiki)
 java的国标商用密码库：[BouncyCastle](https://www.liaoxuefeng.com/wiki/1252599548343744/1305362418368545)
 
