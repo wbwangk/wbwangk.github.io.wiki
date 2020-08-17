@@ -1,3 +1,32 @@
+### [代理重加密 Proxy Re-Encryption](https://blog.csdn.net/Black_BearB/article/details/81228030)
+假定前提：云服务商不可信。云服务商一直拿不到数据明文。直接将密文转换为另一个用户可解密的密文。
+
+密文共享三种方法：
+
+1. 传统方法  
+2. 代理重加密  
+3. 属性加密  
+在第一种传统方法中，需要耗费大量的通信开销和运算代价，并且需要用户增加本地存储空间，这不符合用户通过云计算节省设备开销的初衷。
+
+在第二种代理重加密方法中，主要是通过代理服务器将一个用户的密文转换为另一个用户可以解密的密文，且不泄露用户的私钥和明文信息。这种方法主要是端到端的。
+
+在第三种属性加密方法中，数据拥有者可以利用属性加密，在数据加密的过程中定义一个访问策略只有满足这个访问策略的用户才能够解密，由此来实现密文的共享。这种方法主要是一对多。
+
+### [NuCypher——代理重加密的分布式密钥管理系统](https://www.jianshu.com/p/8f5dee383b88)
+NuCypher KMS 是一个分布式密钥管理系统(KMS)，提供加密和权限控制服务。
+
+代理重加密(proxy re-encryption)  
+
+网站：https://www.nucypher.com/
+
+
+
+白皮书：https://www.chainnode.com/doc/1777
+
+Github：https://github.com/nucypher
+
+### [awesome-cryptography](https://github.com/sobolevn/awesome-cryptography)
+
 ### [共识算法-PBFT](https://blog.csdn.net/wuzhengfei1112/article/details/105890053)
 客户端（c）：向primary发起请求的客户端节点；会触发view change。
 
