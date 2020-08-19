@@ -1,3 +1,46 @@
+### [Fabric v1.4中文文档](https://hyperledger-fabric.readthedocs.io/zh_CN/release-1.4/index.html)
+### [NuCypher KMS 中文白皮书](https://www.chainnode.com/doc/1777)
+### [What is Customer Managed Keys](https://ironcorelabs.com/docs/saas-shield/what-is-cmk/)
+客户管理密钥（CMK）
+
+### [Proxy Re-Encryption](https://github.com/IronCoreLabs/recrypt)
+代理重加密的scala实现，提供jar封装来支持java调用。
+
+半信任代理（semi-trusted proxy）
+
+PRE方案特性：  
+有多种方法可以对PRE方案进行分类。其中一些最重要的是：
+
+- **方向性**描述了从A到B的委托是否也允许从B到A的转换。单向方案不允许这样做。  
+- **交互性**描述了双方是否必须积极参与才能生成转换密钥。非交互式方案仅需要代表的公共密钥。  
+- **传递性**描述了代理是否可以重新委托加密。也就是说，如果代理拥有从A到B的转换密钥和从B到C的转换密钥，它可以生成从a到C的转换密钥吗？非传递性方案不允许这样做。  
+- **串通安全性**描述了委托人是否可以与持有该委托人的转换密钥的代理进行串通以恢复委托人的私钥。串通安全方案不允许这样做。  
+- **多跳**说明是否有可能允许委托人也成为委托人。也就是说，该方案是否允许将已经从Alice转换为Bob的密文随后从Bob转换为Carol。在多跳情况下，代理将隐藏转换，因此链中的任何委托人都可以解密她的委托人之一可以解密的任何消息。  
+
+Recrypt库实现了PRE方案，该方案是单向的，非交互式的，非传递的，串通安全的和多跳的。
+
+[代理重加密的Rust实现](https://github.com/IronCoreLabs/recrypt-rs)  
+
+### [Nightshade: Near Protocol Sharding Design](https://near.org/downloads/Nightshade.pdf)
+是一个区块链分片协议，定义了分片规则、跨分片交易等。
+
+### [IronCore数据控制平台](https://ironcorelabs.com/docs/data-control-platform/)
+转换加密（代理重加密）、正交访问
+
+[信封加密](https://ironcorelabs.com/docs/data-control-platform/concepts/envelope-encryption/)
+
+### [Cryptographically Enforced Access Control for User Data in Untrusted Clouds](https://dspace.mit.edu/bitstream/handle/1721.1/103669/953457139-MIT.pdf?sequence=1&isAllowed=y)
+
+基于属性加密(ABE)
+
+### [Sieve: Cryptographically Enforced Access Control for User Data in Untrusted Clouds](https://www.usenix.org/sites/default/files/conference/protected-files/nsdi16_slides_wang-frank.pdf)
+
+Attribute-based encryption (ABE)
+
+对称密钥的轮换：Key Homomorphism  
+Allows changing key in encrypted data	
+– Symmetric cipher that provides in-place re-encryption
+
 ### [代理重加密 Proxy Re-Encryption](https://blog.csdn.net/Black_BearB/article/details/81228030)
 假定前提：云服务商不可信。云服务商一直拿不到数据明文。直接将密文转换为另一个用户可解密的密文。
 
