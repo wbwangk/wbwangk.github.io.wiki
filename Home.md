@@ -1,3 +1,27 @@
+### [多密钥同态加密Multikey Homomorphic Encryption](https://blog.csdn.net/weixin_43476788/article/details/105388612)
+
+同态加密的一个限制是它只能处理相对于一个密钥的加密数据。然而，很多时候，我们希望处理与几个不同密钥相关的加密数据。例如，多个参与方(每个参与方都有自己的密钥)可能会将其加密的数据上传到云上，我们希望云能够聚合这些数据并在其上计算有用的统计数据。当然，恢复明文结果将依赖于所有合作的各方，每方提供相应的密钥。支持这种处理的同态方案称为多密钥同态Multikey Homomorphic Encryption。
+
+多密钥同态加密的概念，以及基于NTRU密码系统的具体实现，最早由L’opez-Alt等人描述。该方案的一个缺点是，在密钥生成时必须知道参与方数量的上限，因为参数随着参与方数量的增加而增加。(类似的实现在LWE下是可能的，但它只支持固定数量的参与方)
+最近Clear和McGoldrick[描述了LWE(或RLWE)下的一种不同的实现，后来Mukherjee和Wichs对其进行了显著简化。这些方案可以支持任意数量的参与方，但是它们依赖于在密钥生成时必须知道的公共参考串。
+
+其他相关论文：
+
+ Multi-Key FHE from LWE, Revisited
+ Multi-key fully homomorphic encryption report
+ MULTIKEY FULLY HOMOMORPHIC ENCRYPTION AND APPLICATIONS
+ Efficient Multi-Key Homomorphic Encryption with Packed
+Ciphertexts with Application to Oblivious Neural Network
+Inference
+
+### [Schnorr协议：非交互零知识身份证明和数字签名](https://zhuanlan.zhihu.com/p/107752440)
+
+菲亚特-沙米尔（Fiat-Shamir）变换：采用Hash函数的方法来把一个交互式的证明系统变成非交互式的方法被称为Fiat-Shamir变换[8]，它由密码学老前辈Amos Fiat和Adi Shamir两人在1986年提出。
+
+Fiat-Shamir变换，又叫Fiat-Shamir Heurisitc（启发式），或者Fiat-Shamir Paradigm（范式）。
+
+### [密码学承诺之佩德森承诺(Pedersen commitment)原理及应用](https://zhuanlan.zhihu.com/p/108659500)
+
 ### [Fabric v1.4中文文档](https://hyperledger-fabric.readthedocs.io/zh_CN/release-1.4/index.html)
 ### [NuCypher KMS 中文白皮书](https://www.chainnode.com/doc/1777)
 ### [What is Customer Managed Keys](https://ironcorelabs.com/docs/saas-shield/what-is-cmk/)
