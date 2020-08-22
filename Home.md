@@ -1,3 +1,8 @@
+### [机密交易-Gregory Maxwell](https://www.weusecoins.com/confidential-transactions/)
+翻译：E:\Disk\BaaS\隐私计算\机密交易-Gregory Maxwell.txt
+
+Pedersen的承诺的原理、范围证明
+
 ### [多密钥同态加密Multikey Homomorphic Encryption](https://blog.csdn.net/weixin_43476788/article/details/105388612)
 
 同态加密的一个限制是它只能处理相对于一个密钥的加密数据。然而，很多时候，我们希望处理与几个不同密钥相关的加密数据。例如，多个参与方(每个参与方都有自己的密钥)可能会将其加密的数据上传到云上，我们希望云能够聚合这些数据并在其上计算有用的统计数据。当然，恢复明文结果将依赖于所有合作的各方，每方提供相应的密钥。支持这种处理的同态方案称为多密钥同态Multikey Homomorphic Encryption。
