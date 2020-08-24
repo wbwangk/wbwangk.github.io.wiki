@@ -25,6 +25,10 @@ Inference
 
 Fiat-Shamir变换，又叫Fiat-Shamir Heurisitc（启发式），或者Fiat-Shamir Paradigm（范式）。
 
+[第四十七个知识点：什么是Fiat-Shamir变换？](https://www.cnblogs.com/zhuowangy2k/p/12246575.html)
+
+Fiat-Shamir变换是一种可以将Sigma协议变成非交互证明的技术。这不仅仅会让Alice可以通过给Bob发送邮件完成证明(Bob可以稍后阅读邮件而不必返回一个挑战)，而且它能把任何一个Simga协议变成一个数字签名，签名的含义就是“知道这个Sigma协议的秘密的人已经签署了这个消息”。Alice能够创造一个签名一次然后无数次的进行分发，验证者可以不必联系Alice。同时零知识也变得容易了，因为Bob或者其它读者不能做任何事情。
+
 ### [密码学承诺之佩德森承诺(Pedersen commitment)原理及应用](https://zhuanlan.zhihu.com/p/108659500)
 
 ### [Fabric v1.4中文文档](https://hyperledger-fabric.readthedocs.io/zh_CN/release-1.4/index.html)
