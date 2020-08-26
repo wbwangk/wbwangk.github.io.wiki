@@ -1,3 +1,38 @@
+### [ Bristol大学密码学博士生的五十二个知识点](https://www.cnblogs.com/zhuowangy2k/category/1538813.html)
+
+### [Sigma协议](https://www.jinse.com/blockchain/410186.html)
+
+Zk-SNARKs的缺点是需要安全初始设置，Sigma弥补了这一点。
+
+它基于Groth，J.和Kohlweiss，M.（2015）的一篇论文《One-Out-of-Many Proofs: Or How to Leak a Secret and Spend a Coin》 并进一步借鉴了 《Short Accountable Ring Signatures based on DDH》。
+
+下面是[ Bristol大学密码学博士生的五十二个知识点](https://www.cnblogs.com/zhuowangy2k/p/12246080.html)中对Sigma协议的描述：
+
+Sigma协议是Alice想要向Bob证明一些东西的协议（Alice知道一些秘密）。他们有下面的一般范式：Alice知道一个秘密，Alice和Bob都分享了一些相同的信息。因此：
+
+- Alice给Bob发送了一个值，这个值叫做承诺(commitment)。  
+- Bob均匀的随机选择一个挑战(challenge)发送给Alice。  
+- Alice计算一个回应(response)发送给Bob。  
+- Bob检查回应，接受或者拒绝Alice的解释。  
+传说中，如果你把上面的过程画成一个图，这个图看起来像sigma(σ)，所以这个协议就叫Sigma协议。
+
+Sigma协议f:W−>X就是下面的结构。Alice知道(x,w)∈X×W，f(w)=x，Bob知道x。
+
+1.Alice选择r∈W随机的。设置A=f(r)，然后把A发送给Bob。这就是承诺(Alice对r进行承诺)。
+
+2.Bob选择一个c∈k随机的，然后发送给Alice。这就是挑战。
+
+3.Alice计算s=r+c⋅w。然后发送s给Bob。
+
+4.如果f(s)=A+c⋅x成立，Bob接受。
+
+### [ELGamal算法](https://wenku.baidu.com/view/48fa2f315022aaea988f0f32.html)
+ELGamal算法用于加密和签名
+
+### [基于Sigma protocol实现的零知识证明protocol集锦](https://blog.csdn.net/mutourend/article/details/106391126)
+
+其中第三个场景提到“或证明”：Protocol 3. Disjunction (OR) of discrete logs
+
 ### [机密交易-Gregory Maxwell](https://www.weusecoins.com/confidential-transactions/)
 翻译：E:\Disk\BaaS\隐私计算\机密交易-Gregory Maxwell.txt
 
