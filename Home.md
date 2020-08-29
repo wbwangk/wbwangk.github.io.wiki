@@ -1,3 +1,50 @@
+### [Zero-to-Monero门罗币入门](https://www.getmonero.org/library/Zero-to-Monero-1-0-0.pdf)
+
+Basic Concepts 5  
+2.1 A few words about notation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5  
+2.2 Modular arithmetic . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6  
+2.2.1 Modular addition and multiplication . . . . . . . . . . . . . . . . . . . . . . 7  
+2.2.2 Modular exponentiation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8  
+2.2.3 Modular multiplicative inverse . . . . . . . . . . . . . . . . . . . . . . . . . 8  
+2.2.4 Modular equations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9  
+2.3 Elliptic curve cryptography . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10  
+2.3.1 What are elliptic curves? . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10  
+2.3.2 Public key cryptography with elliptic curves . . . . . . . . . . . . . . . . . . 12  
+2.3.3 Diffie-Hellman key exchange with elliptic curves . . . . . . . . . . . . . . . . 13  
+2.3.4 Schnorr signatures and the Fiat-Shamir transform . . . . . . . . . . . . . . 13  
+2.3.5 Signing messages . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15  
+2.4 Curve Ed25519 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16  
+2.4.1 Binary representation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17  
+2.4.2 Point compression . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17  
+2.4.3 EdDSA signature algorithm . . . . . . . . . . . . . . . . . . . . . . . . . . . 18  
+3 Ring Signatures 20  
+3.1 Linkable Spontaneous Anonymous Group (LSAG) signatures . . . . . . . . . . . . 21  
+3.2 Back’s Linkable Spontaneous Anonymous Group (bLSAG) signatures . . . . . . . . 24  
+3.3 Multilayer Linkable Spontaneous Anonymous Group (MLSAG) signatures . . . . . 25  
+3.4 Borromean ring signatures . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 27  
+4 Pedersen Commitments 29  
+4.1 Pedersen commitments . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 29  
+4.2 Amount commitments . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 30  
+4.3 Range proofs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 31  
+4.4 Range proofs in a blockchain . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 32  
+Monero Transactions 34  
+5.1 User keys . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 34  
+5.2 One-time addresses . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 34  
+5.2.1 Multi-output transactions . . . . . . . . . . . . . . . . . . . . . . . . . . . . 36  
+5.3 Subaddresses . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 36  
+5.3.1 Sending to a subaddress . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 37  
+5.4 Integrated addresses . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 38  
+5.5 Transaction types . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 40  
+5.6 Ring Confidential Transactions of type RCTTypeFull . . . . . . .  
+
+
+### [环签名技术 AOS/Borromean](https://blog.csdn.net/qq_31739317/article/details/103706858)
+### [Schnorr技术详解](https://blog.csdn.net/qq_31739317/article/details/103706826)
+介绍了"Sigama协议(∑-protocol)”。
+### [Borromean环签名是如何实现匿名转账的？](https://www.bitesky.com/block/6914.html)
+本文由Gregory Maxwell和Andrew Poelstra共同撰写，详细介绍了Borromean环签名的算法、使用方法及现存的一些问题。
+
+
 ### [ Bristol大学密码学博士生的五十二个知识点](https://www.cnblogs.com/zhuowangy2k/category/1538813.html)
 
 ### [Sigma协议](https://www.jinse.com/blockchain/410186.html)
