@@ -1,3 +1,16 @@
+### 论文：[Pairing-Friendly Elliptic Curves of Prime Order](https://www.cryptojedi.org/papers/pfcpo.pdf)  
+PPT: [Pairing-Friendly Elliptic Curves of Prime Order
+](https://cryptosith.org/michael/data/talks/2006-01-12-bonn.pdf)
+谈到嵌入度k=12  
+
+### [Java Pairing-Based Cryptography Library](https://wenku.baidu.com/view/1c9da953f46527d3240ce09d.html)
+
+### [盘点区块链达成“免信任性”的六种模型](https://www.8btc.com/media/643832)
+作者: Vitalik  
+所谓的免信任性，就是应用的正常工作不以特定参与者按特定方式行事为前提，即使他们将来会在利益的驱使下做出意料之外的举动（也不能使应用的工作状况脱离预期）。
+
+我个人对信任的定义很简单：信任就是对其他人行为的假设。
+
 ### [Zero-to-Monero门罗币入门](https://www.getmonero.org/library/Zero-to-Monero-1-0-0.pdf)
 
 Basic Concepts 5  
