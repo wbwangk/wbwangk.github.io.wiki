@@ -1,3 +1,16 @@
+### [“星火·链网”正式启动，面向全球服务的国家级区块链新型基础设施进入到建设阶段！](https://www.8btc.com/media/643658)
+[PDF版本](http://www.caict.ac.cn/xwdt/ynxw/202009/P020200903620565099474.pdf)
+
+
+### [在Java中监听以太坊智能合约事件]（https://www.qukuaiwang.com.cn/news/143363.html）
+
+### [证券日报：央行数字货币在深圳内测，或引领全国新范式](https://www.8btc.com/media/645102)
+DC/EP
+
+![](https://cdn.8btc.com/wp-content/uploads/2020/09/202009090057503441.jpg)
+
+### [能否用通俗的语言解释『多项式时间』？](https://www.zhihu.com/question/24653072)
+
 ### 论文：[Pairing-Friendly Elliptic Curves of Prime Order](https://www.cryptojedi.org/papers/pfcpo.pdf)  
 PPT: [Pairing-Friendly Elliptic Curves of Prime Order
 ](https://cryptosith.org/michael/data/talks/2006-01-12-bonn.pdf)
