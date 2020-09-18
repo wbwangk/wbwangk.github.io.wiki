@@ -1,3 +1,6 @@
+### [高等代数研究线性空间的意义是什么呢？](https://www.zhihu.com/question/28984549)
+抽象与直觉，矩阵描述运动（迁跃）
+
 ### [区块链监管系统企业接入手册](https://shimo.im/docs/VCcT8T3Dh863x8xx/read)
 
 ### [“星火·链网”正式启动，面向全球服务的国家级区块链新型基础设施进入到建设阶段！](https://www.8btc.com/media/643658)
