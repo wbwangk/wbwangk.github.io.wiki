@@ -1,3 +1,10 @@
+### [引介 | DeFi：无银行的银行服务](https://www.8btc.com/media/651178)
+
+### [从央视正面报道虚拟货币看国家相关监管规则](https://www.8btc.com/media/651145)
+
+### [水银承诺mercurial commitment](https://blog.csdn.net/mutourend/article/details/102937546)
+陷门承诺（trapdoor commitment）
+
 ### [ANSI标准X9.62 ECDSA](https://www.doc88.com/p-387779112911.html)
 
 ### [高等代数研究线性空间的意义是什么呢？](https://www.zhihu.com/question/28984549)
