@@ -1,3 +1,5 @@
+### [GCAC47 Paillier加法同态加密算法](https://cloud.tencent.com/developer/article/1682411)
+
 ### [引介 | DeFi：无银行的银行服务](https://www.8btc.com/media/651178)
 
 ### [从央视正面报道虚拟货币看国家相关监管规则](https://www.8btc.com/media/651145)
