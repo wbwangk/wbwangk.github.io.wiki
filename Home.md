@@ -1,3 +1,33 @@
+### [以太坊颠覆了以太坊：引入密码学实现2.0性能突破](https://www.bilibili.com/read/cv6428496)
+
+以太坊2.0以“分布式+密码学”提高性能，保证控制记账节点需要同步的数据量，实现无状态区块链。
+
+一、状态分片：从单账本到多账本  
+二、向量承诺：从查询到证明  
+三、无状态：从证明账本到证明行为  
+可聚合子向量承诺（aSVC）是一个最新的研究成果，来自论文[《无状态密码货币的可聚合子向量承诺》](https://eprint.iacr.org/2020/527.pdf)。  
+
+承诺c由记账节点持有，代表的是本分片中所有账号和账户的余额；л(i)是用户i的成员证明，代表第i个账户和账户余额在总账本中。
+
+利用拉格朗日插值法可以把子向量变成一个多项式。
+
+
+
+#### [亚瑟王的「随机」挑战：从交互到非交互式零知识证明——探索零知识证明系列（四）](https://www.bilibili.com/read/cv3878630)  
+非交互式零知识证明，英文是 Non-Interactive Zero Knowledge，简称 NIZK
+.  
+
+这里为了保证攻击者不能随意伪造签名，正是利用了离散对数难题（DLP）与 Hash 函数满足抗第二原象（Secondary Preimage Resistance ）这个假设。
+
+而采用 Hash 函数的方法来把一个交互式的证明系统变成非交互式的方法被称为 Fiat-Shamir 变换[5]，它由密码学老前辈 Amos Fiat 和 Adi Shamir 两人在 1986 年提出。
+
+前文提到，失去了挑战，似乎失去了证明的「信任根基」。而在 Schnorr 签名方案中，Hash 函数担负起了「挑战者」的角色，这个角色有一个非常学术的名字：「随机预言机」（Random Oracle）[6]。
+
+
+#### [云中「秘密」：构建非交互式零知识证明----探索零知识证明系列（五）](https://www.bilibili.com/read/cv4323502)  
+
+Trapdoor Permutation   Toxic Wastes
+
 ### [密码学与现代密码学研究](http://www.docin.com/p-299157345.html)
 ![](http://blog.sciencenet.cn/home.php?mod=attachment&filename=%BF%AD%C8%F6%C3%DC%C2%EB%C5%CC.png&id=150766)
 http://blog.sciencenet.cn/blog-1362128-1095141.html
