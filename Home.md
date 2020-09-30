@@ -1,3 +1,20 @@
+### [密码学与现代密码学研究](http://www.docin.com/p-299157345.html)
+![http://blog.sciencenet.cn/blog-1362128-1095141.html](http://blog.sciencenet.cn/home.php?mod=attachment&filename=%BF%AD%C8%F6%C3%DC%C2%EB%C5%CC.png&id=150766)
+
+### [《山东省区块链产业发展白皮书 （2020）》](https://mp.weixin.qq.com/s/hEf2WHKoFBSXY5Fvn727YA)
+
+### [初识「零知识」与「证明」——探索零知识证明系列（一）](https://www.bilibili.com/read/cv3205162)
+时间拨到1985年，乔布斯刚刚离开苹果，而 S. Goldwasser 博士毕业后来到了 MIT，与 S. Micali，Rackoff 合写了一篇能载入计算机科学史册的经典：『交互式证明系统中的知识复杂性』[8]:  
+
+交互证明的表现形式是两个（或者多个图灵机）的「对话脚本」，或者称为 Transcript。
+
+（写得很棒的零知识入门：证明、交互式、三色图（地图三染色问题
+）、信息vs知识、可验证计算与电路可满足性问题）
+#### [从「模拟」理解零知识证明：平行宇宙与时光倒流 —— 探索零知识证明系列（二）](https://www.bilibili.com/read/cv3256994)
+概率加密、语义安全：假设你是一个攻击者，你通过密文在多项式时间内计算不出来任何有价值的信息。
+
+#### [读心术：从零知识证明中提取「知识」——探索零知识证明系列（三）](https://www.bilibili.com/read/cv3498031)
+
 ### [GCAC47 Paillier加法同态加密算法](https://cloud.tencent.com/developer/article/1682411)
 
 ### [引介 | DeFi：无银行的银行服务](https://www.8btc.com/media/651178)
