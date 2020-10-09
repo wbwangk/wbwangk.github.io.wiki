@@ -1,3 +1,10 @@
+### [FUSIONFoundation/awesome-fusion](https://github.com/FUSIONFoundation/awesome-fusion)
+#### [DCRM（Decentralized Control Rights Management）](https://www.fusion.org/products/dcrm)
+DCRM  (Decentralized Control Rights Management) is a true interoperable solution that is more powerful than atomic swaps, more secure than sharded key storage schemes, safer and cheaper than multi-signature schemes. 
+[白皮书](https://uploads-ssl.webflow.com/5cbf7269aa4c8ec895500d90/5cd19865da79bd05684babfc_Fusion%20White%20Paper.pdf)  
+[黄皮书](https://uploads-ssl.webflow.com/5cbf7269aa4c8ec895500d90/5cd19874373c9579f4d9b6ee_DCRM%20Yellow%20Paper.pdf)  
+#### [Fusion Open Source community website](https://fsn.dev/)
+#### [FOSC GitHub](FOSC GitHub)
 ### [以太坊颠覆了以太坊：引入密码学实现2.0性能突破](https://www.bilibili.com/read/cv6428496)
 
 以太坊2.0以“分布式+密码学”提高性能，保证控制记账节点需要同步的数据量，实现无状态区块链。
