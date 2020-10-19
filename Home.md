@@ -1,3 +1,9 @@
+### [<群论>对左陪集关系的理解](https://zhuanlan.zhihu.com/p/23886266)
+代数系统、半群、陪集
+### [paillier加密算法原理详解](https://www.cnblogs.com/sssssaylf/p/12398133.html)
+有原理解释，g的选择、有例子  
+有参考价值的文章：[Paillier加密算法的推导](https://zhuanlan.zhihu.com/p/106340045)
+
 ### [FUSIONFoundation/awesome-fusion](https://github.com/FUSIONFoundation/awesome-fusion)
 #### [DCRM（Decentralized Control Rights Management）](https://www.fusion.org/products/dcrm)
 DCRM  (Decentralized Control Rights Management) is a true interoperable solution that is more powerful than atomic swaps, more secure than sharded key storage schemes, safer and cheaper than multi-signature schemes. 
