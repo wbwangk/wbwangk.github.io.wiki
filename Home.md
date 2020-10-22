@@ -1,3 +1,38 @@
+### [一文读懂Filecoin分叉项目Filestar文曲星](https://www.8btc.com/media/658231)
+Filestar实现新的P1封装算法（可选包括 SHA512，Poseidon，Pederson 和 Blake2s）提高封装效率；引入递归零知识证明技术，实现消息的链下聚合，提高全网的TPS；在Window PoST中，引入VRF 随机抽查技术，减少矿工的抽查次数。除此之外，FileStar不同于Filecoin只激励存储证明，FileStar将逐步实现对存储资源、计算资源和带宽资源的激励，实现分布式的存储、可验证计算、可度量带宽的分布式互联网物理基础设施。  
+白皮书介绍  
+
+###[《区块链监管系统企业接入手册》 在线手册
+](https://shimo.im/docs/VCcT8T3Dh863x8xx/)
+
+ 《区块链监管系统企业接入手册》，可复制链接后用石墨文档 App 或小程序打
+
+### [一文读懂Cypherium，央行数字货币枢纽](https://www.8btc.com/media/658162)
+根据官方定义，Cypherium 是一个高度可扩展且无需许可的混合区块链平台，兼有工作量证明和拜占庭容错共识，致力于实现区块链网络可扩展性、去中心化和商业化可行性的最大值，满足企业级应用的性能要求。
+
+总结一下，Cypherium就是一个高性能公链，致力于发展大规模的区块链商业化应用。Cypherium 创新性地采用混合共识机制。区块链共识分为两个过程，第一个过程：选举验证者；第二个过程：打包与验证区块。
+
+Cypherium 在共识的第一个过程，也就是选举记账人这个阶段采用了 PoW 共识。在第二阶段，也就是打包记账阶段，Cypherium 则选用了效率较高的 HotStuff 机制来打包验证区块，极大地增加了区块链的可扩展性。
+
+HotStuff 是改进型 PBFT 算法，Facebook 区块链采用的 LibraBFT 共识算法，同样基于 HotStuff。与Libra不同的是，LibraBFT为中心化固定节点共识算法，Cypherium团队实现了无需许可完全去中心化的HotStuff算法。
+
+Cypherium 相应地设计了选举链+交易链的双链架构。其中选举链运行 PoW 共识，用来选取验证委员会，交易链则运行HotStuff ，提高扩展性。
+
+### [一文了解以太坊第一大彩票项目Pool Together新版本](https://www.8btc.com/media/657930)
+用户投注的本金收益用于返奖，本金每周退回。
+
+我们在一个游戏中建立了这个模型，在这个游戏中，一个区分者与一个使用实例/证人对并做两件事情中的一件的证明神谕对抗
+
+### [自7月以来，比特币平均每笔交易价值增长500％至15万美元](https://www.8btc.com/media/659155)
+151000美元的比特币平均每笔交易价值是以太坊平均每笔交易价值793美元的190倍，这表明机构在比特币市场的参与度明显提高。
+
+### [NFT崭露头角，但距离大众到底还有多远？](https://www.8btc.com/media/658511)
+Hype Cycle for Blockchain Technologies,2020
+![](https://appserversrc.8btc.com/post/71ff3f895eef66270dc182ca1dbd2445.png)
+
+### [以太坊上的数字签名](https://www.8btc.com/article/659688)
+签名的重放攻击
+
 ### [<群论>对左陪集关系的理解](https://zhuanlan.zhihu.com/p/23886266)
 代数系统、半群、陪集
 ### [paillier加密算法原理详解](https://www.cnblogs.com/sssssaylf/p/12398133.html)
