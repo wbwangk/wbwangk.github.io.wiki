@@ -12,8 +12,7 @@
 Filestar实现新的P1封装算法（可选包括 SHA512，Poseidon，Pederson 和 Blake2s）提高封装效率；引入递归零知识证明技术，实现消息的链下聚合，提高全网的TPS；在Window PoST中，引入VRF 随机抽查技术，减少矿工的抽查次数。除此之外，FileStar不同于Filecoin只激励存储证明，FileStar将逐步实现对存储资源、计算资源和带宽资源的激励，实现分布式的存储、可验证计算、可度量带宽的分布式互联网物理基础设施。  
 白皮书介绍  
 
-### [《区块链监管系统企业接入手册》 在线手册
-](https://shimo.im/docs/VCcT8T3Dh863x8xx/)
+### [《区块链监管系统企业接入手册》 在线手册](https://shimo.im/docs/VCcT8T3Dh863x8xx/)
 
  《区块链监管系统企业接入手册》，可复制链接后用石墨文档 App 或小程序打
 
