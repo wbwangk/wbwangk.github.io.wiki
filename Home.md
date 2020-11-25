@@ -1,3 +1,16 @@
+### [Hyperledger Fabric 国密改造项目介绍](https://mp.weixin.qq.com/s/FoO2ZdeAaRzniPMU6Wu7hQ)
+
+### [HashKey：详解欧盟委员会稳定币监管提案方向与意义](https://www.8btc.com/media/669944)
+资产相关型 token 是一种参考多种法定货币、一种或多种商品、一种或多种加密资产或者它们的组合，以维持自身价值稳定的加密资产。
+
+e-money token 是锚定单一法定货币以维持自身价值稳定，主要用于交易的加密资产。
+
+### [盘点头部去中心化保险项目：解决流动性之后，轮到安全性了](https://www.8btc.com/media/669753)
+金融的四大支柱——银行、保险、信托和证券，都会以不同的形式出现在DeFi世界。
+
+### [DeFi科普丨DeFi中的借贷及Aave、Compound的比较](https://www.8btc.com/article/672602)
+如果必须提供价值高于实际贷款额度的代币，那么贷款的意义何在？一开始就卖掉自己的代币不就可以了？答案是：“加杠杆”
+
 ### [门限密码学的理论、实现和应用](https://www.doc88.com/p-5791005390301.html)
 这是一个上海交大硕士论文
 
