@@ -1,3 +1,12 @@
+### [美国工业互联网联盟首次发布《工业数字化转型白皮书》](https://docs.qq.com/pdf/DT0lvZFZTT0NZR0Rw)
+### [RFID安全密码协议（转）](https://www.jianshu.com/p/1ece8b3c4458)
+一、Hash-Lock协议  
+二、随机化的Hash-Lock协议  
+三、Hash链协议  
+四、Hash链中基于Hash的ID变化协议  
+五、David的数字图书馆RFID协议  
+[浅谈基于哈希函数的RFID身份认证协议](http://www.eepw.com.cn/article/201601/284986.htm)
+
 ### [工业物联网体系架构](https://cloud.tencent.com/developer/article/1088322)
 CoAP（约束应用协议）是专门用于受限节点和网络的协议。
 
