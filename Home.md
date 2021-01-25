@@ -1,3 +1,9 @@
+### [基于电子标签的产品防伪方法和系统](https://patents.google.com/patent/CN102663591A/zh)
+英文：[Product anti-counterfeiting method and system based on electronic tag](https://patents.google.com/patent/CN102663591A/en)
+
+### [复合公钥的生成方法](https://patents.google.com/patent/CN101340282B/zh)
+英文地址：https://patents.google.com/patent/CN101340282B/en
+
 ### [美国工业互联网联盟首次发布《工业数字化转型白皮书》](https://docs.qq.com/pdf/DT0lvZFZTT0NZR0Rw)
 ### [RFID安全密码协议（转）](https://www.jianshu.com/p/1ece8b3c4458)
 一、Hash-Lock协议  
