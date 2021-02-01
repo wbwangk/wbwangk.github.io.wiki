@@ -1,3 +1,9 @@
+### [chapter2.2 integers](https://wenku.baidu.com/view/b202a2bfc77da26925c5b0c3)
+
+[珠宝标签](https://ss0.bdstatic.com/70cFvHSh_Q1YnxGkpoWK1HF6hhy/it/u=2573772292,905978228&fm=26&gp=0.jpg)
+[手持贴标机](https://gimg2.baidu.com/image_search/src=http%3A%2F%2Fimg3.99114.com%2Fgroup10%2FM00%2F83%2FDA%2FrBADsloynk2ASpJxAAD7Ta8a8mg583.jpg&refer=http%3A%2F%2Fimg3.99114.com&app=2002&size=f9999,10000&q=a80&n=0&g=0n&fmt=jpeg?sec=1614750323&t=01fb33a6e77e36b3f649dd0d334619d5)
+[指环扫码器](https://ss3.bdstatic.com/70cFv8Sh_Q1YnxGkpoWK1HF6hhy/it/u=3743908575,3527883712&fm=26&gp=0.jpg)
+
 ### [基于电子标签的产品防伪方法和系统](https://patents.google.com/patent/CN102663591A/zh)
 英文：[Product anti-counterfeiting method and system based on electronic tag](https://patents.google.com/patent/CN102663591A/en)
 
