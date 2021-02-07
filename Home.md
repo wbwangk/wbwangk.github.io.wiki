@@ -1,3 +1,4 @@
+### [购物纸质小票变电子小票？有市民吐槽不方便](https://www.sohu.com/a/320147142_100191055)
 ### [chapter2.2 integers](https://wenku.baidu.com/view/b202a2bfc77da26925c5b0c3)
 
 [珠宝标签](https://ss0.bdstatic.com/70cFvHSh_Q1YnxGkpoWK1HF6hhy/it/u=2573772292,905978228&fm=26&gp=0.jpg)
