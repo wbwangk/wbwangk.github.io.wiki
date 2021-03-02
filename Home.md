@@ -1,3 +1,12 @@
+### [DizmeID 基金会和技术项目(数字身份认证））](https://www.oschina.net/news/131200/linux-fundation-announce-dizmeid-fundation)
+近日，Linux 基金会宣布成立 DizmeID 基金会和技术项目，旨在支持数字身份认证。这项工作将把自主身份的优势与必要的合规性和监管结合起来，目的是使钱包持有者能够拥有和控制他们的数字身份以及数据访问和分发。其创始成员包括：Algorand、Fabrick 和 InfoCert，A.P.S.P. 是准会员。
+
+### [面向物联网的去中心化身份和访问管理（DIAM）](https://mp.weixin.qq.com/s/_ODCj8cvFtbmtBxvpRUbSQ)
+Hyperledger电信特别兴趣组[1]与Linux基金会的LF Edge合作，发布了一份解决方案概要，解决了物联网中集中身份和访问管理（IAM，ID and Access Management）的问题，并引入了使用Hyperledger Fabric的分布式替代方案。
+
+[白皮书：Decentralized ID and Access Management (DIAM) for IoT Networks ](https://www.hyperledger.org/wp-content/uploads/2021/02/HL_LFEdge_WhitePaper_021121_3.pdf)
+白皮书翻译：物联网网络的分散式ID和访问管理（DIAM）.docx
+
 ### [基于区块链的匿名电子投票方案研究与设计_赖恒财.caj](基于区块链的匿名电子投票方案研究与设计_赖恒财.caj)
 硕士论文，对区块结构、以太坊原理的描述很完整。
 
