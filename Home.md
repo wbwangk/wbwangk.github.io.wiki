@@ -1,3 +1,5 @@
+### [Juniper：2025年Loot boxes(舔箱子)收入将超过200亿美元](http://www.199it.com/archives/1217285.html)
+
 ### [DizmeID 基金会和技术项目(数字身份认证））](https://www.oschina.net/news/131200/linux-fundation-announce-dizmeid-fundation)
 近日，Linux 基金会宣布成立 DizmeID 基金会和技术项目，旨在支持数字身份认证。这项工作将把自主身份的优势与必要的合规性和监管结合起来，目的是使钱包持有者能够拥有和控制他们的数字身份以及数据访问和分发。其创始成员包括：Algorand、Fabrick 和 InfoCert，A.P.S.P. 是准会员。
 
