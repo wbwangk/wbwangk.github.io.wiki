@@ -1,3 +1,13 @@
+### [2020年工业互联网标识解析标准化白皮书](http://www.199it.com/archives/1224020.html)
+**主动标识载体:**
+
+结合 5G、窄带物联网（NB-IoT）等新连接技术，推动标识载体从条形码、RFID 等被动标识载体向 SIM 卡、模组等主动标识载体方向拓展。建立物联网设备与标识解析的连接接口，在可信状态下支持基于标识的设备发现、数据获取、数据运营等服务能力，提供可靠的数据支撑和传输保障。同时，提供信息安全服务能力，保证终端安全及通信安全。
+
+国际相关标准化工作: IETF（互联网工程任务组）的 DETNET 确定性网络组、LPWAN 低功耗广域网上 IPv6 组、LISP定位器/ID 分离协议组，NWG 网络工作组。
+
+### [阿里云区块链逻辑架构图](https://help.aliyun.com/document_detail/85263.html?spm=a2c4g.11186623.6.544.66084d867uNd29)
+![](http://docs-aliyun.cn-hangzhou.oss.aliyun-inc.com/assets/pic/85263/cn_zh/1610534264266/%E9%80%BB%E8%BE%91%E6%9E%B6%E6%9E%84%E5%9B%BE.png)
+
 ### [Juniper：2025年Loot boxes(舔箱子)收入将超过200亿美元](http://www.199it.com/archives/1217285.html)
 
 ### [DizmeID 基金会和技术项目(数字身份认证））](https://www.oschina.net/news/131200/linux-fundation-announce-dizmeid-fundation)
