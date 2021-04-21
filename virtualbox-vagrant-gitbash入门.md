@@ -36,7 +36,7 @@ $ vagrant ssh （进入虚拟机）
 ```
 Vagrant.configure("2") do |config|
         config.vm.box = "ubuntu/xenial64"
-        config.vm.define "Wang1" do |wang1|
+        config.vm.define "wang1" do |wang1|
                 wang1.vm.network "private_network", ip: "192.168.1.110"
                 wang1.vm.hostname = "wang1"
         end
