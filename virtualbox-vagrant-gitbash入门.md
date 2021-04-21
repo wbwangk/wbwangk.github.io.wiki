@@ -5,6 +5,20 @@
 
 virtualbox的下载页面上，需要额外下载Extension Pack。然后通过virtualbox的菜单`全局设定->扩展`来安装扩展包。  
 
+### 概述
+virtualbox、vagrant、git三个软件中，git会安装git bash工具，git bash可以充当linux终端窗口软件使用。  
+1. 通过windows开始菜单点git bash快捷项，启动git bash窗口。git bash窗口中可以直接使用linux命令，如cd(进目录）、mkdir(创建目录）等。  
+2. 在git bash窗口中创建vagrant工作目录。如果windows下安装了多个盘符，如c: 、d:等，则需要映射到linux的目录。如当前在c:盘中，要进入d:/temp目录，需要输入`$ cd /d/temp`。如果把windows目录e:/vagrant做为工作目录，则：
+```
+$ cd /e
+$ mkdir vagrant
+$ cd vagrant
+```
+3. 如下文的“vagrant入门”中说明的编辑Vagrantfile文件，执行vagrant up和vagrant ssh。
+4. 执行vagrant ssh后就离开了windows，进入了linux。可参照下文的“常用linux命令”来学习基本的linux操作。
+5. 如果需要docker环境，则需要安装docker引擎，可参考[Docker入门](https://github.com/wbwangk/wbwangk.github.io/wiki/Docker%E5%85%A5%E9%97%A8)。
+也可参考docker官方的[docker](https://docs.docker.com/engine/)引擎安装说明和[docker-compose](https://docs.docker.com/compose/)安装说明。
+
 ### vagrant入门　
 1.建个目录(如C:/U)，在鼠标右键菜单中选择“Git Bash”。然后执行vagrant init，发现目录下新建了一个Vagrantfile文件。  
 2.修改Vagrantfile文件将base换成ubuntu/xenial64 (其他的镜像参考这个[链接](https://atlas.hashicorp.com/boxes/search)) 
