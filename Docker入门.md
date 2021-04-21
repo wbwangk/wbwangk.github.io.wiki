@@ -42,6 +42,11 @@ $ docker -v  (查看docker引擎版本)
 $ systemctl status docker  或 service docker status
 ```
 这种方式安装的docker版本是最新的，甚至可以选装测试版。docker官方文档地址：[docs.docker.com](https://docs.docker.com)(有时不翻墙很慢)。
+
+ubuntu操作系统下的官方安全指南：
+
+https://docs.docker.com/engine/install/ubuntu/
+
 ## 运行docker容器
 两种容器：短任务和长任务。
 ####短任务
