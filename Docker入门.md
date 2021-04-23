@@ -170,6 +170,12 @@ ubuntu16内置了rsyslog。在ubuntu下（其他linux貌似相同）要将docker
 ```
 tail /var/log/syslog -n 100
 ```
-
+#### 进入docker容器
+```
+$ docker ps   (查询docker容器id)
+$ docker exec -it 05c8e0489339 bash
+或
+$ docker exec -it 05c8e0489339 /bin/sh
+```
 #### docker清理
 参考[这个文档](https://hub.docker.com/r/martin/docker-cleanup-volumes/)  
