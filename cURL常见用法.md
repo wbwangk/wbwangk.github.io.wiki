@@ -82,6 +82,11 @@ Connection: keep-alive
 127.0.0.1       block2  block2
 127.0.0.1       localhost
 ```
+#### 下载文件
+```
+$ curl -o go1.tar.gz https://dl.google.com/go/go1.16.3.linux-386.tar.gz
+$ curl -O https://dl.google.com/go/go1.16.3.linux-386.tar.gz
+```
 #### 访问https地址
 ```
 curl --cacert /etc/ipa/ca.crt https://c7007.ambari.apache.org/KdcProxy
