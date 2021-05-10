@@ -1,3 +1,10 @@
+### [Hyperledger Fabric上的Solidity智能合约](https://medium.com/coinmonks/solidity-smart-contract-on-hyperledger-fabric-3d50f25e577b)
+
+https://github.com/hyperledger/fabric-chaincode-evm
+fabric
+
+支持以太坊evm，支持用solidity编写的程序运行在Fabric上。
+
 ### [中兴对华为NB-IoT的大反击 - CLAA](https://blog.csdn.net/iotisan/article/details/52607390)
 国际Lora联盟LoRa Alliance是一个开放的非盈利组织，以物联网发展为己任，促进联盟成员合作，共同推动LoRa技术和LoRaWAN协议发展，提供全球开放的安全接入标准和电信级物联网低功耗广覆盖连接，全球联盟成员超过300家。
 
