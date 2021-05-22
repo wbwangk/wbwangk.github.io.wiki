@@ -1,3 +1,10 @@
+### [Filecoin官方：删除对SECIO安全传输的支持](https://www.jinse.com/news/blockchain/780571.html)
+SECIO是一种类似于TLS的安全性传输，于2014年为IPFS和libp2p开发，以缓解与TLS1.2的差距。SECIO已成为所有libp2p实现的主要安全传输方式，因为其底层算法得到了广泛支持。
+
+SECIO从未被视为永久性的安全传输工具。现在我们有了Noise可以广泛支持，而TLS1.3可以支持其实现，现在可以弃用SECIO了。
+
+因此，如果我们不能在任何地方都支持TLS1.3或QUIC，那么如何才能成功弃用SECIO并转而使用更现代、使用更广泛的安全性传输？答案是Noise安全传输，它是根据Noise协议框架创建的。Noise提供了一组模式，用于构成广泛支持的密码原语，这使我们能够更轻松地在各种libp2p实现中添加支持。
+
 ### [深入了解IPFS（1/6）：从入门到高级指南](https://blog.csdn.net/weixin_42310458/article/details/100136082)
 [英文原文](https://hackernoon.com/understanding-ipfs-in-depth-1-5-a-beginner-to-advanced-guide-e937675a8c8a?ref=hackernoon.com)
 
