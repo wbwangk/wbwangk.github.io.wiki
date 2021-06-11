@@ -1,3 +1,5 @@
+### [工信部、网信办印发《关于加快推动区块链技术应用和产业发展的指导意见》](https://mp.weixin.qq.com/s/If5T61n5rc2QitEzrNCpiw)
+
 ### [干货 | 一文搞懂可验证延迟函数（VDF）（一）](https://www.feixiaohao.com/news/3633687.html)
 VDF 相当于一种时间流逝的证明
 
