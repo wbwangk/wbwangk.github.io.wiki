@@ -1,3 +1,17 @@
+### [工业互联网平台创新合作中心成员单位名单](https://mp.weixin.qq.com/s/O44RzkmP6c9zTRxMEwmOlg)
+### [疯狂！凌晨1点百万账户抢购BZZ！红遍全网的Swarm到底值多少钱？](https://www.8btc.com/article/6649097）
+	[SWARM上线在即，你不得不了解的流量奖励机制！](https://www.8btc.com/media/6648115)：SWAP—Swarm的流量奖励；支票簿chequebook，合并小额支付。
+### [简析：为什么Filecoin无效数据也是有效？](https://zhuanlan.zhihu.com/p/367637258)
+那用来存储的文件来源是哪里？
+
+1，经由 Fil-Market 存储市场，用户通过接口上传文件。
+
+2，封装离线数据上传。
+
+3，生成随机数据进行封装,也可以将自己感兴趣的文件封装到 CC 类型的扇区中
+
+目前参与提交的真实数据在4.2PB，目前Filecoin全网总存储规模在2EB，相当于有效数据规模的487倍。
+
 ### [工信部、网信办印发《关于加快推动区块链技术应用和产业发展的指导意见》](https://mp.weixin.qq.com/s/If5T61n5rc2QitEzrNCpiw)
 
 ### [干货 | 一文搞懂可验证延迟函数（VDF）（一）](https://www.feixiaohao.com/news/3633687.html)
