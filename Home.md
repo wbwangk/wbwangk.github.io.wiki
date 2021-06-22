@@ -1,5 +1,15 @@
+### [2019-MAY-15 Schnorr Signature specification](https://upgradespecs.bitcoincashnode.org/2019-05-15-schnorr/)
+
+### [基于区块链的政务数据共享](https://zhuanlan.zhihu.com/p/358282261)
+
+### [Fabric交易数据结构](https://blog.csdn.net/liu_hang_yu/article/details/78990074)
+
+### [如何写好重点研发计划项目预申报书？](https://mp.weixin.qq.com/s/-ozliuiaxCO0xNX_WBJkQg)
+
+### [Crypto Libraries for Developers](https://cryptobook.nakov.com/crypto-libraries-for-developers)
+密码库
 ### [工业互联网平台创新合作中心成员单位名单](https://mp.weixin.qq.com/s/O44RzkmP6c9zTRxMEwmOlg)
-### [疯狂！凌晨1点百万账户抢购BZZ！红遍全网的Swarm到底值多少钱？](https://www.8btc.com/article/6649097）
+### [疯狂！凌晨1点百万账户抢购BZZ！红遍全网的Swarm到底值多少钱？](https://www.8btc.com/article/6649097)
   [SWARM上线在即，你不得不了解的流量奖励机制！](https://www.8btc.com/media/6648115)：SWAP—Swarm的流量奖励；支票簿chequebook，合并小额支付。
 ### [简析：为什么Filecoin无效数据也是有效？](https://zhuanlan.zhihu.com/p/367637258)
 那用来存储的文件来源是哪里？
