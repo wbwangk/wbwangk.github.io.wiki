@@ -1,3 +1,22 @@
+### [密码学最佳实践](https://gist.github.com/atoponce/07d8d4c833873be2f68c34f9afc5a78a)
+按优先顺序使用：
+
+NaCL、libsodium 或 monocypher  
+Ed25519  
+RFC6979（确定性 DSA/ECDSA）  
+
+### [Bitcoin-IBE](https://github.com/monkeylord/bitcoin-ibe)
+**Identity Public Key(IPK)**
+
+Bitcoin ID-Based Encryption
+
+Derive Child Keys from Parent Keys and ASCII string.
+
+It's not exactly the IBE in pairing cryptography, but is IBE-like and useful in child key deriving.
+
+### [LiKe：用于安全物联网通信的轻量级无证书密钥协议](https://github.com/pietrotedeschi/like-iot)
+LiKe 是一种轻量级的免配对无证书密钥协商协议，适用于物联网设备之间的通信集成。它是在广泛使用的OpenWSN协议栈中开发的，集成了标准化的 IEEE 802.15.4-2015 MAC 层，并在OpenMote-b设备中进行了测试。
+
 ### [2019-MAY-15 Schnorr Signature specification](https://upgradespecs.bitcoincashnode.org/2019-05-15-schnorr/)
 
 ### [基于区块链的政务数据共享](https://zhuanlan.zhihu.com/p/358282261)
