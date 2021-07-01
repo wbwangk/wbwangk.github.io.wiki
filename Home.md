@@ -1,3 +1,16 @@
+### [分布式哈希表DHT（Kademlia算法）——通俗易懂](https://blog.csdn.net/qq_26720653/article/details/106496916)
+一所1000人的学校，现在学校突然决定拆掉图书馆（不设立中心化的服务器），将图书馆里所有的书都分发到每位学生手上（所有的文件分散存储在各个节点上）。
+
+### [基于区块链的政务数据共享](https://zhuanlan.zhihu.com/p/358282261)
+![https://pic4.zhimg.com/80/v2-f7bbc67f0b7cd03d66f7f0fc12b89d27_1440w.jpg]
+
+党的十九届四中全会《决定》把推进全国一体化政务服务平台建设作为完善国家行政体制、创新行政管理和服务方式的关键举措，是推进国家治理体系和治理能力现代化改革的基础要素。
+
+
+### [区块链应用场景架构解决方案(ppt)](https://www.toutiao.com/i6978665231006597664)
+### [MuSig2: Simple Two-Round Schnorr Multisignatures](https://medium.com/blockstream/musig2-simple-two-round-schnorr-multisignatures-bf9582e99295)
+MuSig2 allows for non-interactive signing
+
 ### [密码学最佳实践](https://gist.github.com/atoponce/07d8d4c833873be2f68c34f9afc5a78a)
 按优先顺序使用：
 
