@@ -1,3 +1,13 @@
+### [JWT令牌](https://datatracker.ietf.org/doc/html/rfc7519)
+"iss" (Issuer) Claim  
+一般是认证服务器，如sso.example.com  
+
+"aud" (Audience) Claim  
+一般是应用服务器，如api.example.com  
+
+ "sub" (Subject) Claim  
+一般用标识登录用户
+
 ### [如何撰写专利技术交底书](https://zhuanlan.zhihu.com/p/25893971)
 专利的三要素：1）要解决的技术问题，2）采取的技术手段，3）实现的技术效果
 
