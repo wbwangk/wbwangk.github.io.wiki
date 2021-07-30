@@ -1,3 +1,11 @@
+### [一照含证](https://baike.baidu.com/item/%E4%B8%80%E7%85%A7%E5%90%AB%E8%AF%81/54100285?fr=aladdin)
+
+### [General Purpose Frameworks for Secure Multi-party Computation](https://rwc.iacr.org/2020/slides/Hastings.pdf)
+
+安全多方计算通用框架(ppt)
+
+### [ElGamal:Public-Key Cryptosystem](http://cs.indstate.edu/~jgrewal/steps.pdf)
+
 ### [JWT令牌](https://datatracker.ietf.org/doc/html/rfc7519)
 "iss" (Issuer) Claim  
 一般是认证服务器，如sso.example.com  
