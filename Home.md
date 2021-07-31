@@ -3357,9 +3357,6 @@ ECDSA 签名的例子：
 
 谁来成为“记账员”？这又要由区块链的共识机制来决定。
 
-### 质量保险
-
-产品责任保险：车撞人，车坏。保人，不保车。 产品质量保险：车撞人，车坏。保车，不保人。 [出处](https://m.cpic.com.cn/c/2018-06-03/1546792.shtml)
 
 ### [PDF安全](https://www.fileopen.com/hubfs/ebooks/ThinkingPersonsGuidetoDRM.pdf)
 
@@ -3449,19 +3446,6 @@ JWT+以太坊实现JWT令牌的区块链留痕。
 
 ### [《大数据交易区块链技术应用标准》贵阳2017](https://www.sohu.com/a/146597287_296848)
 
-### 工信部公开征求对《关于加强质量品牌建设 支撑制造业高质量发展的实施意见（征求意见稿）》的意见
-
-https://mp.weixin.qq.com/s/BIU
-
-### 关系图谱
-
-使用百度echart展示关系图谱：https://echarts.baidu.com/examples/editor.html?c=graph-circular-layout
-
-将第二行替换为：`$.get('https://raw.githubusercontent.com/wbwangk/wbwangk.github.io/master/tmp/les-miserables.gexf', function (xml) {`
-
-可以看到图表的输入已经变成了我自定义的，如文字有“王伟兵”。
-
-在`.gexf`配置文件定义中，`  `定义了**关系**。source和target都是引用签名的node定义。
 
 ### [杭州互联网法院诉讼平台](http://www.netcourt.gov.cn/portal/main/domain/index.htm)
 
@@ -3471,20 +3455,6 @@ https://mp.weixin.qq.com/s/BIU
 
 FabToken是一个允许你使用Hyperledger Fabric发行，转移，回收tokens的token管理系统。
 
-### [无锡市人民政府关于进一步深化现代产业发展政策的意见](https://mp.weixin.qq.com/s/4n991ppmpAUklQOU8a-kXw)
-
-【04】支持企业攻关关键核心技术
-
-- 重点在物联网、集成电路、高性能计算、人工智能、大数据、虚拟现实和区块链等新一代信息技术产业，“两机”关键部件、深远海装备、微纳制造和增材制造等先进制造业，数字经济、生物医药、生命健康、新材料、新能源和节能环保等新兴产业，以及高技术服务业等相关领域，组织实施产业前瞻与关键共性技术研发计划，单个项目给予最高500万元的研发资助。
-
-【06】支持重大创新平台建设
-
-- 鼓励引导各区政府、企业与高等院校、科研院所、著名科学家团队等在锡创设新型研发机构，按新建新型研发机构所在区政府实际补助该机构建设经费的20%，给予该机构最高1亿元后补助支持；支持新型研发机构开展研发创新活动，对已建成的新型研发机构，择优按上年度非财政经费支持的研发经费支出给予最高20%的奖励，单个机构最高奖励1000万元。
-
-【16】支持企业知识产权创建
-
-- 实施专利资助和专利保险补贴。对授权专利在申请、代理、授权以及维持等过程中产生的费用进行适当资助。对获得专利奖的单位和个人予以适当奖励。对企业购买的专利保险给予适当补贴。
-- 鼓励企业实施知识产权战略。根据企业知识产权制度建设、机构人员建设和经费投入，以及专利数据库建设、专利产出、专利实施成效、专利保护等给予最高不超过50万元的资助。
 
 ### 区块链+医疗健康
 
@@ -3514,14 +3484,6 @@ We create property around digital assets and facilitates economic transactions t
 在智能城市建设成果汇报中，郑宇教授介绍，宿迁30多个部门分别接入城市计算平台，汇集当地人社局、自然资源局、市场监管局、公积金管理中心、民政局、税务局等政府部门以及数百家企业的实时数据。
 
 通过城市计算平台独有的数字网关技术，确保在大数据“不出库”的情况下攻克了数据融合与数据安全之间长期存在的治理难题；在此基础上，对多源异构数据进行特征提取，运用时空数据的AI算法，洞悉城市的现状、预知城市的未来、辅助城市管理决策，为宿迁市提供智能信用、智能政务、智能文旅等“M个板块”以及城市画像、智能宿迁APP等在内的“多个应用”。未来，城市计算平台构建的开放式生态环境还将赋能更多企业，借助模块化AI能力，帮助合作伙伴建立业务能力，共同解决城市中的应用难题。
-
-### [聚合支付报告首度公开，深度解读行业发展八大趋势](https://baijiahao.baidu.com/s?id=1621061357059717656&wfr=spider&for=pc)
-
-### [意锐小白盒](https://www.inspiry.cn/)移动支付
-
-支持微信、支付宝、云闪付。可连接小键盘、银行pos、小票打印机、PC等。
-
-### [《2019年认证认可检验检测工作要点》发布](https://mp.weixin.qq.com/s?__biz=MzAwNzUzNzU1MQ==&mid=2651208028&idx=1&sn=dc2b053d960cf164e0632ebd9b71a194&chksm=808e0fbcb7f986aaa8ccec93b13bb6ff25c4fd35008ee9a8ed0ca0ab74ddd10bd8b4917ff111&mpshare=1&scene=1&srcid=04021nwYGPk074NyAIKCxFna&key=f1b1b4aaf75e0cb5cb8ab15d5a3f546ed4f185505d2fe38d77edc2c3dcda48f0da5b57399af4672b5a0eb99169b0a39ff2b3ce7d5b08ab0f486bdbbcb347231fbae428f7185310a4619975b2039ace4b&ascene=1&uin=MTAyOTYwOTUyMw%3D%3D&devicetype=Windows+10&version=62060739&lang=zh_CN&pass_ticket=d2061J4FurqTKls7auyEcAYw58nxnbEUHnCWaR9R7Jd25EjXtoq49BmSEMa9His0)
 
 ### [额头出汗原则](https://wiki.mbalib.com/wiki/辛勤原则)
 
@@ -3555,32 +3517,9 @@ IBFT，全称 Istanbul Byzantine Fault Tolerance (伊斯坦布尔拜占庭容错
 
 比特币和以太坊分别用59.54亿人民币和11.32亿人民币的成本，来维护价值高达4470亿和966亿人民币的加密货币网络。每1元的比特币的安全成本为0.013元。
 
-### [国务院办公厅关于深入开展消费扶贫助力打赢脱贫攻坚战的指导意见](http://www.cpad.gov.cn/art/2019/1/15/art_1461_93105.html?from=timeline)
-
-### 安全测试笔记
-
-7.1.2 注册页面验证码不失效 注册页面发送短信处虽然增加了验证码，但是验证码不失效，可重放发送短信请求进行短信轰炸（同时，“发送时间间隔过断”有错别字）
-
-### 国家标准
-
-现行和即将实施食品技术类强制国家标准59条[1]((http://www.gb688.cn/bzgk/gb/std_list_type?r=0.4910481089509746&page=5&pageSize=10&p.p1=1&p) 现行和即将实施的食品技术类推荐国家标准1293条[2](http://www.gb688.cn/bzgk/gb/std_list_type?r=0.20297146687837775&p.p1=2&p.p5=PUBLISHED|TOBEIMP&p.p6=67&p.p90=circulation_date&p.p91=desc) 现行和即将实施的农业类强制国家标准170条[3](http://www.gb688.cn/bzgk/gb/std_list_type?r=0.19708214239649124&p.p1=1&p.p5=PUBLISHED|TOBEIMP&p.p6=65&p.p90=circulation_date&p.p91=desc) 现行和即将实施的农业类推荐国家标准2496条[3](http://www.gb688.cn/bzgk/gb/std_list_type?r=0.3864398457813478&p.p1=2&p.p5=PUBLISHED|TOBEIMP&p.p6=65&p.p90=circulation_date&p.p91=desc)
-
-### [质量链专利填报](https://docs.qq.com/sheet/DSXl4bVRweGpJZ25k?newPad=1&newPadType=clone&tab=BB08J2)
-
-### [天眼查检索专利](https://www.tianyancha.com/s/zhuanli)
-
-检索后出现专利列表页面，点击“查看详情”按钮后进入专利详情页。在专利详情页的右上方，有的专利会显示一个PDF字样的下载按钮，点击可以下载PDF格式的专利详细文档。
-
-天眼查上一些专利显示的信息不全，可以到国家知识产权局下的“[中国及多国专利审查信息查询](http://cpquery.sipo.gov.cn/txnIndex.do?purl=http%3A%2F%2Fcpquery.sipo.gov.cn%2FtxnPantentInfoList.do%3Finner-flag%3Aopen-type%3Dwindow%26inner-flag%3Aflowno%3D1551953509852)”根据专利名称查询。
-
-[知网专利检索](https://kns.cnki.net/kns/brief/result.aspx?dbprefix=SCOD)  
-支持按发明人/申请人检索。
-
 ### [二维码的生成细节和原理](https://www.cnblogs.com/alantu2018/p/8504373.html)
 
 ### [专利申请基础知识](https://wenku.baidu.com/view/8d7c1c6d2bf90242a8956bec0975f46527d3a7e2.html)
-
-### [TrustData：2018年短视频行业发展简析](http://www.199it.com/archives/730075.html)
 
 ### 信通院白皮书
 
@@ -3593,13 +3532,7 @@ IBFT，全称 Istanbul Byzantine Fault Tolerance (伊斯坦布尔拜占庭容错
 
 ### [互联网新闻信息服务管理规定](http://www.cac.gov.cn/2017-05/02/c_1120902760.htm)
 
-### [市场监管总局印发《假冒伪劣重点领域治理工作方案（2019-2021）》](https://mp.weixin.qq.com/s/eO7sfFwSaY1FElMQ6YQLqA)
-
 ### [详解Google Authenticator工作原理](https://www.csdn.net/article/2014-09-23/2821808-Google-Authenticator)
-
-### 有赞、酷客多、微盟
-
-https://baijiahao.baidu.com/s?id=1622058678825014428&wfr=spider&for=pc
 
 ### [Hyperledger Caliper 安装使用分析](https://blog.csdn.net/u013938484/article/details/80979810)
 
@@ -3611,44 +3544,9 @@ https://baijiahao.baidu.com/s?id=1622058678825014428&wfr=spider&for=pc
 
 这篇文章的BaaS和区块链描述可当作区块链话术使用。
 
-### [1.今日头条 精准竞价广告价格](http://toutiao.appho.cn/kanli.html)
-
-### [落地页](https://baike.baidu.com/item/落地页/673016?fr=aladdin)
-
-三秒原则:秒懂、秒信、秒杀
-
-### [区域零售连锁的有赞样本：广缘e购“变形计”！](http://finance.ifeng.com/a/20181204/16602869_0.shtml)
-
-### [有赞赵强：有赞如何帮商家投广告？](http://finance.ifeng.com/a/20181206/16607190_0.shtml)
-
-以往商家过于注重用户一次性ROI(投资回报率)，但是在获客成本提升的背景下，商家更应该关注用户的LTV(客户终生价值)，广告效果评估从ROI到LTV，是社交电商广告投放必须要转变的思维。
 
 ### 中国链湾白皮书
 
-### [“小程序跳转小程序”功能调整](https://mp.weixin.qq.com/cgi-bin/announce?action=getannouncement&announce_id=11541056526eufNY&version=&lang=zh_CN&token=1246405614)
-
-### [微商进化史](https://www.huxiu.com/article/256315.html)
-
-### [易观：中国网上零售B2C市场年度综合分析2018(39页)（附下载链接）](http://www.3mbang.com/i-1081.html)
-
-### [微信小店与第三方微信商城有何区别呢？](https://baijiahao.baidu.com/s?id=1595439184519878052&wfr=spider&for=pc)
-
-微信小店是由微信官方开发，功能相对比较基础，无法满足个性化或深入的需求，无法定制开发。微信商城服务商众多，功能更加丰富，商家可随意挑选符合自己需求的商城，能满足商家各种个性化需求。
-
-### [雷军追捧的Costco模式究竟是什么？](http://www.woshipm.com/pmd/136625.html)
-
-Costco（好市多） Jet更极致，只收会员费。每个Jet用户花费每年49.99美元，雇佣Jet为他们挑选最划算的商品
-
-1. 过去工业化时代是一个“人找货”的搜索逻辑中
-2. 经营用户，往往是一个货找人的推荐模型
-
-### [李叫兽：品牌之后，下一代的用户经营工具是什么？](https://mp.weixin.qq.com/s/LpIanuC3jQxMlYyMx77yzA)
-
-从经营产品到经营用户的产品体系 过去商品流通的一个重要特点是媒体和卖场的分离 Costco
-
-### [云集，三年时间杀入电商第一梯队，凭什么？](https://baijiahao.baidu.com/s?id=1598640200546846432&wfr=spider&for=pc)
-
-过去三年，有两家奇葩电商公司，都是通过社交模式交易规模跨过百亿，迅速挤入电商第一阵营，一个是众所周知的拼多多；一个就是湖畔大学四期学员肖尚略创办的云集。
 
 ### PC调试手机APP
 
