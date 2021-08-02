@@ -35,23 +35,23 @@ client用到TURN服务必须通过某种方式获取peers的地址，这个超�
 
 OSI 模型将网络分为 7 层，而 TCP/IP 模型将其分为 4 层，从角色的角度考虑 P2P 是有益的：
 
-+=============================+
-|            roles            |
-+=============================+
-| applications                |
-+-----------------------------+
-| protocols & data structures |
-+-----------------------------+
-| content routing             |
-+-----------------------------+
-| swarm topology              |
-+-----------------------------+
-| peer routing                |
-+-----------------------------+
-| discovery                   |
-+-----------------------------+
-| identity                    |
-+-----------------------------+
++=============================+  
+|            roles            |  
++=============================+  
+| applications                |  
++-----------------------------+  
+| protocols & data structures |  
++-----------------------------+  
+| content routing             |  
++-----------------------------+  
+| swarm topology              |  
++-----------------------------+  
+| peer routing                |  
++-----------------------------+  
+| discovery                   |  
++-----------------------------+  
+| identity                    |  
++-----------------------------+  
 ### [一照含证](https://baike.baidu.com/item/%E4%B8%80%E7%85%A7%E5%90%AB%E8%AF%81/54100285?fr=aladdin)
 
 ### [General Purpose Frameworks for Secure Multi-party Computation](https://rwc.iacr.org/2020/slides/Hastings.pdf)
