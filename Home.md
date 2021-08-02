@@ -1,3 +1,57 @@
+### [基于区块链的去中心化学习管理系统智能合约](https://link.springer.com/article/10.1007/s42979-021-00661-1)
+为保证BLMS内部攻击的安全性，应用了细粒度权限（FGP）流机制，负责维护学术层和行政层之间的权限访问和撤销权限的证明。
+
+### [TURN协议(RFC5766详解)](https://blog.csdn.net/kenn1117/article/details/72822803)
+如果一台主机处于NAT后面，那么在一定条件下两台主机无法之间进行通讯。在这种条件下，那么使用中继服务提供通讯是有必要的。
+这个规范定义了一个名为TURN(使用中继穿越NAT)的协议，它允许一台主机使用中继服务与对端进行报文传输。TURN不同于其它中继协议在于它
+允许客户机使用一个中继地址与多个对端同时进行通讯。
+   TURN协议也是ICE(交互式连接建立)协议的组成部分，也可以单独使用。
+
+一个处于NAT内的主机想要与其他主机进行通讯，其他主机有可能也处于NAT内。为了实现这个目的，
+主机利用“打洞”的技术用于发现直接通讯的路径；然而，这个通讯路径能够直接穿越NAT而无需使用中继。
+
+
+[RFC5128] and [RFC4787]定义的这种“打洞”技术不能够适用于任何NAT情况，例如某主机位于的NAT路由器使用的“地址依赖映射”
+或“地址-端口依赖映射”，那么这种“打洞”技术通常会失败。
+
+当无法找到一个直接通讯路径时，必须要使用到服务中继来进行互换报文。这种中继通常适用于在公网环境下，两个都处于NAT环境下的主机进行通讯场景。
+
+本文定义了一个名为TURN的协议，它允许两个处于NAT环境的主机利用中继进行通讯。client能够在TURN Server上分配资源，与peer（对端）进行通讯，
+也能够决定何时应该停止通讯。
+
+client需要关联一个TURN Server的地址作为中继，称为relayed server address。当客户发送报文给TURN Server，
+TURN Server使用relayed server address作为源地址向其他peer进行中继转发报文。
+
+client用到TURN服务必须通过某种方式获取peers的地址，这个超越了本文的范畴，可以使用email互换信息，另一种是可以参考[RFC5128]。
+
+如果TURN被使用于ICE[RFC5245],那么relayed transport address和这些peers的地址都必须提供给ICE进行选择，
+如果TURN和ICE被作为SIP协议的一部分，。。。。
+
+### [P2P技术详解(三)：P2P技术之STUN、TURN、ICE详解](https://www.cnblogs.com/zhiji6/p/10495165.html)
+
+### [Ngrok 实现内网穿透教程（Ngrok 和 Sunny-Ngrok ）](https://blog.csdn.net/qq_33404395/article/details/80788233)
+
+### [P2P手册](https://github.com/hackergrrl/p2p-handbook#static-bootstrap-list)
+
+OSI 模型将网络分为 7 层，而 TCP/IP 模型将其分为 4 层，从角色的角度考虑 P2P 是有益的：
+
++=============================+
+|            roles            |
++=============================+
+| applications                |
++-----------------------------+
+| protocols & data structures |
++-----------------------------+
+| content routing             |
++-----------------------------+
+| swarm topology              |
++-----------------------------+
+| peer routing                |
++-----------------------------+
+| discovery                   |
++-----------------------------+
+| identity                    |
++-----------------------------+
 ### [一照含证](https://baike.baidu.com/item/%E4%B8%80%E7%85%A7%E5%90%AB%E8%AF%81/54100285?fr=aladdin)
 
 ### [General Purpose Frameworks for Secure Multi-party Computation](https://rwc.iacr.org/2020/slides/Hastings.pdf)
