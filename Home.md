@@ -1,3 +1,5 @@
+### [IEEE2418.2-2020《区块链系统的数据格式标准》](E:\Disk\自主区块链\参考\IEEE2418.2-2020《区块链系统的数据格式标准》(IEEE2418.2-2020IEEEStandardforDataFormatforBlockchainSystems).pdf)
+
 ### [基于区块链的去中心化学习管理系统智能合约](https://link.springer.com/article/10.1007/s42979-021-00661-1)
 为保证BLMS内部攻击的安全性，应用了细粒度权限（FGP）流机制，负责维护学术层和行政层之间的权限访问和撤销权限的证明。
 
