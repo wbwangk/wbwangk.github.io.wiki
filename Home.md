@@ -1,3 +1,5 @@
+### [一文详解欧洲区块链服务基础设施（EBSI）](https://www.8btc.com/article/6705193)
+
 ### [IEEE2418.2-2020《区块链系统的数据格式标准》](E:\Disk\自主区块链\参考\IEEE2418.2-2020《区块链系统的数据格式标准》(IEEE2418.2-2020IEEEStandardforDataFormatforBlockchainSystems).pdf)
 
 ### [基于区块链的去中心化学习管理系统智能合约](https://link.springer.com/article/10.1007/s42979-021-00661-1)
